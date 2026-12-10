@@ -1,0 +1,55 @@
+{
+  "name": "@malsa-dev/visual-guard",
+  "version": "0.1.0",
+  "description": "Zero-dependency 1:1 native-pixel visual QC slicer, video frame extractor, and coding-agent guardrail hooks (PreToolUse/PostToolUse/Stop) that prevent vision-tool silent downscaling and unverified UI/media sign-offs.",
+  "type": "module",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "Malsa Dev <contact@malsastudio.kro.kr>",
+  "homepage": "https://github.com/malsa-dev/visual-guard#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/malsa-dev/visual-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/malsa-dev/visual-guard/issues"
+  },
+  "keywords": [
+    "visual-qc",
+    "screenshot",
+    "pixel-exact",
+    "tile-slicer",
+    "vision",
+    "coding-agent",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "hooks",
+    "guardrails",
+    "cli"
+  ],
+  "bin": {
+    "visual-guard": "./bin/visual-guard.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node ./bin/visual-guard.mjs doctor"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "maxSide": 960,
+  "tileMaxSide": 900,
+  "tileOverlap": 140,
+  "minVideoShortSide": 704,
+  "scope": [
+    "screenshots/**",
+    "renders/**",
+    "qc/**"
+  ],
+  "ignore": [
+    "**/node_modules/**",
+    "**/.git/**",
+    "**/favicon.*",
+    "**/icon.png",
+    "**/icon-[0-9]*.png",
+    "**/apple-touch-icon*"
+  ],
+  "blockDownscaleCommands": true,
+  "blockOversizedReads": true,
+  "blockContactSheetReads": true,
+  "enforceStopGate": true,
+  "maxStopBlocks": 3
+}
